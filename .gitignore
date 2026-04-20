@@ -1,0 +1,27 @@
+# Datasets
+data/
+*.zip
+*.tar.gz
+
+# Model Weights and Checkpoints
+outputs/checkpoints/
+*.pth
+*.pt
+*.pkl
+*.h5
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*~
+.pytest_cache/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
